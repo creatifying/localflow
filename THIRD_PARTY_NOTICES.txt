@@ -1,0 +1,42 @@
+LocalFlow's application code and original icon generator are licensed under
+the MIT license in LICENSE. Other projects retain their own copyrights
+and licenses; this app does not claim ownership of faster-whisper or Whisper.
+
+Direct runtime components (downloaded during setup, not bundled here):
+
+faster-whisper 1.2.1 — MIT — SYSTRAN
+https://github.com/SYSTRAN/faster-whisper
+License copy: LICENSES/faster-whisper.txt
+
+CTranslate2 — MIT — SYSTRAN and the OpenNMT Authors
+https://github.com/OpenNMT/CTranslate2
+License copy: LICENSES/CTranslate2.txt
+
+PyAV 16.0.1 — BSD-3-Clause — original committers
+https://github.com/PyAV-Org/PyAV
+License copy: LICENSES/PyAV.txt
+PyAV wheels include FFmpeg libraries with their own licensing conditions.
+See https://pyav.org/docs/stable/overview/installation.html and
+https://ffmpeg.org/legal.html before redistributing a Python runtime or
+FFmpeg binaries. This release does not bundle those binaries.
+
+OpenAI Whisper models — MIT — OpenAI
+https://github.com/openai/whisper
+License copy: LICENSES/Whisper.txt
+Model weights are downloaded from the upstream faster-whisper model
+repositories when the user requests setup or chooses a new model.
+
+uv — MIT or Apache-2.0 — Astral Software Inc.
+https://github.com/astral-sh/uv
+License copies: LICENSES/uv-MIT.txt and LICENSES/uv-Apache-2.0.txt
+
+Python and additional transitive dependencies (including NumPy, ONNX
+Runtime, Hugging Face Hub and tokenizers) are installed separately and
+retain their respective licenses in the installed environment. Models,
+the Python runtime, downloaded wheels and personal app-support data are
+excluded from the repository and release archive. These notices are not
+a license inventory for a separately bundled runtime; review that complete
+dependency set before changing the distribution to include it.
+
+LocalFlow is an independent project. It is not affiliated with Wispr Flow,
+Apple, OpenAI, SYSTRAN, or the other projects listed above.

@@ -1,0 +1,20 @@
+LocalFlow project artwork
+
+Generation mode: built-in image_gen (no fallback CLI/API key).
+Artwork is illustrative branding, not an actual application screenshot.
+Final files:
+- Docs/images/localflow-hero.png
+- Docs/images/localflow-focus.png
+- Docs/images/creator-banner.png
+
+HERO
+Use case: ads-marketing. Asset type: wide GitHub README hero for LocalFlow, an independent open-source Mac voice typing app by Umang Chourasia (GitHub creatifying). Create a refined editorial product-brand image, wide landscape roughly 2:1. Deep graphite background with a subtle warm ivory light falloff, a sculptural translucent frosted-glass sound wave made of seven slender red rounded bars floating near the right side, subtle natural reflections and restrained red glow. On the left render precise, clean large typography with the exact title "LocalFlow", under it the exact smaller line "Hold. Speak. Release.", and the discreet creator credit "by Umang Chourasia". A small abstract control-key glyph can sit near the wave. Tasteful macOS-inspired glass material, generous negative space, premium but quiet, no clutter, no gradients in the text, no app screenshots, no fake UI, no Apple logo, no badge or security claims, no extra copy. Make this look like an intentional indie software brand, not a generic AI poster.
+
+FOCUS
+Use case: photorealistic-natural. Asset type: wide editorial lifestyle image for the LocalFlow documentation. A calm realistic desk scene with a thin unbranded silver laptop slightly off center, a real tactile keyboard in the foreground with the left control key subtly illuminated red, soft daylight, warm off-white desk, graphite and red details. One delicate translucent red sound-wave sculpture rests beside the laptop as an illustrative accent. Laptop screen is abstract and softly out of focus, absolutely no legible UI or text. Restrained clean indie-developer aesthetic, believable materials and small natural imperfections, generous breathing room, landscape roughly 2:1. No people, no Apple logos, no text or watermarks, no fabricated product screenshot, no stock-photo hustle clutter. Cohesive with a graphite/frosted glass/red waveform software brand. This is an editorial illustration of hands-free writing, not an actual app screenshot.
+
+CREATOR
+Use case: ads-marketing. Asset type: wide creator banner for the Support section of the LocalFlow open-source README. A refined graphic editorial composition with warm ivory paper-like background and deep graphite typography, a small sculptural translucent-glass red waveform on the right, plenty of whitespace. Render the exact headline "Built by Umang Chourasia" and below it the exact smaller handle "@creatifying". Small quiet caption "Independent tools. Shared openly.". Landscape approximately 2.5:1. Consistent typographic sophistication with the LocalFlow dark graphite/red-glass hero, but a lighter warm palette for this footer. No payment QR code, no invented payment URL, no logos of payment companies, no extra icons, no fake testimonials, no badges or certifications, no watermarks. Human-scale indie software maker identity, thoughtful and understated.
+
+HERO TARGETED CORRECTION
+Edit target: the supplied LocalFlow hero image. Make exactly one correction: change the glyph on the small glass keyboard key near the upper right from the Command symbol (⌘) to the Control symbol (⌃), a simple upward chevron/caret. The default dictation hotkey is Control, so it must not show Command. Keep the entire composition, dimensions, background, red seven-bar glass waveform, all typography, the exact words LocalFlow, Hold. Speak. Release., and by Umang Chourasia, colors, lighting, spacing and materials unchanged. Do not add any other elements or text.

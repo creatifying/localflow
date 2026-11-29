@@ -1,0 +1,42 @@
+LocalFlow 1.2.2 validation — 28 November 2026
+
+Local hardware: Apple M5 MacBook Air, 16 GB RAM, macOS 27.2.1.
+
+Passed locally:
+- Optimized native arm64 build and ad-hoc hardened-runtime signature.
+- Signed microphone entitlement and microphone usage description.
+- Left/right hotkey isolation, async event delivery, Escape cancellation,
+  and discarding callbacks after the listener stops.
+- Owner-only app support directories and crash-recording cleanup.
+- Real faster-whisper speech, silence, invalid-file and worker recovery tests.
+- Offline cached model load and fail-closed behavior with an empty cache.
+- Release packaging and architecture-labelled ZIP/checksum generation.
+- GitHub workflow validation with actionlint.
+
+Observed in earlier app builds on this Mac:
+- Actual hold-to-talk speech appeared in the user's Codex message box.
+- Native SMAppService registered launch at login.
+- The idle worker used no additional CPU at ps's 0.01-second precision
+  during a 30-second sample. The native app used 0.05 seconds CPU.
+- A short speech sample took about 0.44 seconds with two inference threads.
+
+Version 1.2.2 changes only the listening waveform color and project/release
+packaging. The previously verified targeted-paste text-delivery code is
+unchanged. Runtime setup now pins and verifies the uv installer script.
+
+Not yet established:
+- Clean-Mac interactive installation behavior.
+- Developer ID signing or Apple notarization; no certificate/profile was
+  supplied. Current downloadable ZIPs are development builds.
+- A long battery rundown, external security audit, or app-store review.
+
+Do not label development assets as notarized or production-certified.
+
+Remote validation completed:
+- Apple Silicon and Intel native builds, signed bundle checks, hotkey
+  self-tests, and real transcription tests all passed on macOS 15 runners.
+  https://github.com/creatifying/localflow/actions/runs/46132907763
+- Both architecture ZIPs, checksums, and draft-release creation passed.
+  https://github.com/creatifying/localflow/actions/runs/46132919781
+- Documentation and branding changes after this run do not alter the
+  version 1.2.2 application code or the already-built release binaries.
